@@ -32,7 +32,6 @@
   font-size: 24rpx;
   color: #ffffff;
   margin-bottom: 8rpx;
-  text-shadow: 0 2rpx 10rpx rgba(255, 255, 255, 0.5);
 }
 
 .countdown {
@@ -40,12 +39,11 @@
   font-weight: bold;
   color: #ff0000;
   font-family: monospace;
-  text-shadow: 0 0 20rpx #ff0000, 0 0 40rpx #ff0000;
   background-color: rgba(251, 188, 5, 0.8);
   padding: 20rpx 30rpx;
   border-radius: 15rpx;
   border: 4rpx solid #ffffff;
-  box-shadow: 0 0 30rpx rgba(251, 188, 5, 0.8);
+  box-shadow: 0 0 5rpx rgba(251, 188, 5, 0.8), 0 0 10rpx rgba(251, 188, 5, 0.8);
   min-width: 200rpx;
   text-align: center;
 }
@@ -57,7 +55,6 @@
   font-size: 28rpx;
   color: #ffffff;
   font-weight: bold;
-  text-shadow: 0 2rpx 10rpx rgba(255, 255, 255, 0.5);
   background-color: transparent;
   padding: 15rpx 25rpx;
   border-radius: 10rpx;

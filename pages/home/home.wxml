@@ -60,7 +60,9 @@
           data-library="random"
           bindtap="selectWordLibrary"
         >
-          <view class="category-icon random-icon"></view>
+          <view class="category-icon random-icon">
+            <image class="category-image" src="/assets/images/random.png"></image>
+          </view>
           <text class="category-name">随机</text>
         </view>
         <view 
@@ -68,7 +70,9 @@
           data-library="animal"
           bindtap="selectWordLibrary"
         >
-          <view class="category-icon animal-icon"></view>
+          <view class="category-icon animal-icon">
+            <image class="category-image" src="/assets/images/animal.png"></image>
+          </view>
           <text class="category-name">动物</text>
         </view>
         <view 
@@ -76,7 +80,9 @@
           data-library="plant"
           bindtap="selectWordLibrary"
         >
-          <view class="category-icon plant-icon"></view>
+          <view class="category-icon plant-icon">
+            <image class="category-image" src="/assets/images/plant.png"></image>
+          </view>
           <text class="category-name">植物</text>
         </view>
         <view 
@@ -84,7 +90,9 @@
           data-library="food"
           bindtap="selectWordLibrary"
         >
-          <view class="category-icon food-icon"></view>
+          <view class="category-icon food-icon">
+            <image class="category-image" src="/assets/images/food.png"></image>
+          </view>
           <text class="category-name">食物</text>
         </view>
         <view 
@@ -92,7 +100,9 @@
           data-library="daily"
           bindtap="selectWordLibrary"
         >
-          <view class="category-icon daily-icon"></view>
+          <view class="category-icon daily-icon">
+            <image class="category-image" src="/assets/images/daily.png"></image>
+          </view>
           <text class="category-name">生活用品</text>
         </view>
         <view 
@@ -100,7 +110,9 @@
           data-library="transport"
           bindtap="selectWordLibrary"
         >
-          <view class="category-icon transport-icon"></view>
+          <view class="category-icon transport-icon">
+            <image class="category-image" src="/assets/images/transport.png"></image>
+          </view>
           <text class="category-name">交通工具</text>
         </view>
       </view>
