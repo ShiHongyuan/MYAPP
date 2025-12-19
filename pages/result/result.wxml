@@ -1,0 +1,66 @@
+<!-- result.wxml -->
+<view class="result-container">
+  <view class="header">
+    <text class="title">游戏结束！</text>
+  </view>
+  
+  <!-- 核心数据展示 -->
+  <view class="result-card">
+    <view class="score-section" animation="{{congratulationsAnimation}}">
+      <text class="score-label">总得分</text>
+      <text class="score-value">{{score}}</text>
+      <text class="congratulations" wx:if="{{showCongratulations}}">🎉 祝贺你！</text>
+    </view>
+    
+    <view class="stats-section">
+      <view class="stat-item">
+        <text class="stat-label">总共</text>
+        <text class="stat-value">{{totalWords}}词</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-label">猜对</text>
+        <text class="stat-value">{{guessedCount}}词</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-label">正确率</text>
+        <text class="stat-value">{{correctRate}}%</text>
+      </view>
+    </view>
+  </view>
+  
+  <!-- 词语列表 -->
+  <view class="words-section">
+    <!-- 猜对的词语 -->
+    <view class="word-list-card">
+      <text class="list-title">猜对的词语</text>
+      <view class="word-tags">
+        <view class="word-tag correct" wx:for="{{guessedWords}}" wx:key="index">
+          {{item}}
+        </view>
+        <view class="word-tag empty" wx:if="{{guessedWords.length === 0}}">
+          没有猜对的词语
+        </view>
+      </view>
+    </view>
+    
+    <!-- 跳过的词语 -->
+    <view class="word-list-card">
+      <text class="list-title">跳过的词语</text>
+      <view class="word-tags">
+        <view class="word-tag skipped" wx:for="{{skippedWords}}" wx:key="index">
+          {{item}}
+        </view>
+        <view class="word-tag empty" wx:if="{{skippedWords.length === 0}}">
+          没有跳过的词语
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <!-- 操作按钮 -->
+  <view class="buttons-section">
+    <view class="action-button primary-button" bindtap="playAgain">再玩一次</view>
+    <view class="action-button secondary-button" bindtap="backToHome">返回首页</view>
+    <view class="action-button share-button" bindtap="shareResult">分享成绩</view>
+  </view>
+</view>

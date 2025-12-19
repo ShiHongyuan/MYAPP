@@ -1,0 +1,168 @@
+/* result.wxss */
+.result-container {
+  min-height: 100vh;
+  background-color: #4285f4;
+  padding: 80rpx 30rpx 40rpx;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40rpx;
+  padding-top: 20rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* 核心数据展示 */
+.result-card {
+  background-color: #ffffff;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.score-section {
+  margin-bottom: 40rpx;
+}
+
+.score-label {
+  display: block;
+  font-size: 28rpx;
+  color: #5f6368;
+  margin-bottom: 10rpx;
+}
+
+.score-value {
+  display: block;
+  font-size: 120rpx;
+  font-weight: bold;
+  color: #ff9800;
+}
+
+.congratulations {
+  display: block;
+  font-size: 32rpx;
+  color: #34a853;
+  margin-top: 20rpx;
+  font-weight: bold;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 40rpx;
+  border-top: 1rpx solid #dadce0;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #5f6368;
+  margin-bottom: 5rpx;
+}
+
+.stat-value {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #202124;
+}
+
+/* 词语列表 */
+.words-section {
+  margin-bottom: 40rpx;
+}
+
+.word-list-card {
+  background-color: #ffffff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.list-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #202124;
+  margin-bottom: 20rpx;
+}
+
+.word-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15rpx;
+}
+
+.word-tag {
+  padding: 10rpx 20rpx;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+  font-weight: 500;
+}
+
+.word-tag.correct {
+  background-color: #e6f4ea;
+  color: #34a853;
+}
+
+.word-tag.skipped {
+  background-color: #fce8e6;
+  color: #ea4335;
+}
+
+.word-tag.empty {
+  background-color: #f8f9fa;
+  color: #5f6368;
+  font-style: italic;
+}
+
+/* 操作按钮 */
+.buttons-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.action-button {
+  height: 90rpx;
+  border-radius: 20rpx;
+  font-size: 28rpx;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.primary-button {
+  background-color: #ff9800;
+  color: #ffffff;
+}
+
+.secondary-button {
+  background-color: #f8f9fa;
+  color: #202124;
+  border: 1rpx solid #dadce0;
+}
+
+.share-button {
+  background-color: #f8f9fa;
+  color: #202124;
+  border: 1rpx solid #dadce0;
+}

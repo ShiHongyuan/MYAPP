@@ -1,0 +1,11 @@
+<!-- launch.wxml -->
+<view class="launch-container">
+  <view class="logo-container">
+    <text class="logo" animation="{{animationData}}">疯狂猜词</text>
+  </view>
+  <view class="loading-container">
+    <view class="loading-bar">
+      <view class="loading-progress"></view>
+    </view>
+  </view>
+</view>

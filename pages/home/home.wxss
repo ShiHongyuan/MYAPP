@@ -1,0 +1,203 @@
+/* home.wxss */
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4285f4 70%, #9c27b0 100%);
+  padding: 100rpx 30rpx 40rpx;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40rpx;
+}
+
+.section {
+  background-color: rgba(200, 200, 200, 0.3);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 20rpx;
+  display: block;
+  text-align: center;
+}
+
+/* 游戏时间按钮 */
+.time-buttons {
+  display: flex;
+  gap: 15rpx;
+  justify-content: space-between;
+}
+
+.time-button {
+  flex: 1;
+  min-width: 120rpx;
+  height: 70rpx;
+  border-radius: 10rpx;
+  border: 2rpx solid rgba(255, 255, 255, 0.3);
+  background-color: rgba(200, 200, 200, 0.3);
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 500;
+}
+
+/* 游戏模式时间说明 */
+.mode-description {
+  margin-top: 15rpx;
+  text-align: center;
+}
+
+.description-text {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 22rpx;
+}
+
+/* 自定义时间设置 */
+.custom-time-setting {
+  margin-top: 30rpx;
+}
+
+.custom-time-setting .setting-label {
+  display: block;
+  color: #ffffff;
+  font-size: 24rpx;
+  margin-bottom: 15rpx;
+  text-align: center;
+}
+
+.slider {
+  margin: 20rpx 0;
+}
+
+.time-button.active {
+  border-color: #ff9800;
+  background-color: #ff9800;
+  color: #ffffff;
+}
+
+/* 词库分类卡片 */
+.category-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 140rpx;
+  color: #ffffff;
+  padding: 20rpx;
+  box-sizing: border-box;
+  background-color: rgba(200, 200, 200, 0.3);
+}
+
+.category-card.active {
+  background-color: rgba(255, 152, 0, 0.3);
+}
+
+.category-icon {
+  width: 50rpx;
+  height: 50rpx;
+  margin-bottom: 15rpx;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+}
+
+/* 分类图标样式 */
+.random-icon {
+  background-color: rgba(255, 215, 0, 0.3);
+}
+
+.animal-icon {
+  background-color: rgba(255, 99, 71, 0.3);
+}
+
+.plant-icon {
+  background-color: rgba(60, 179, 113, 0.3);
+}
+
+.food-icon {
+  background-color: rgba(255, 182, 193, 0.3);
+}
+
+.daily-icon {
+  background-color: rgba(100, 149, 237, 0.3);
+}
+
+.transport-icon {
+  background-color: rgba(147, 112, 219, 0.3);
+}
+
+.category-name {
+  font-size: 22rpx;
+  font-weight: 500;
+}
+
+/* 设置项 */
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 开关颜色 */
+switch {
+  color: #ff9800 !important;
+}
+
+.setting-label {
+  font-size: 24rpx;
+  color: #ffffff;
+}
+
+/* 开始游戏按钮 */
+.start-button {
+  height: 100rpx;
+  border-radius: 20rpx;
+  background: linear-gradient(135deg, #4158D0 60%, #C850C0 100%);
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-top: 20rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+/* 底部提示 */
+.bottom-hint {
+  margin-top: 40rpx;
+  text-align: center;
+}
+
+.bottom-hint text {
+  font-size: 18rpx;
+  color: #ffffff;
+  opacity: 0.8;
+}

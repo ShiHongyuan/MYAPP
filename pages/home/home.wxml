@@ -1,0 +1,129 @@
+<!-- home.wxml -->
+<view class="home-container">
+  <view class="header">
+    <text class="title">疯狂猜词</text>
+  </view>
+  
+  <view class="content">
+    <!-- 游戏时间选择 -->
+    <view class="section">
+      <text class="section-title">游戏模式</text>
+      <view class="time-buttons">
+        <button 
+          class="time-button {{gameMode === 'quick' ? 'active' : ''}}" 
+          data-mode="quick"
+          bindtap="selectGameMode"
+        >
+          快速游戏
+        </button>
+        <button 
+          class="time-button {{gameMode === 'classic' ? 'active' : ''}}" 
+          data-mode="classic"
+          bindtap="selectGameMode"
+        >
+          经典模式
+        </button>
+        <button 
+          class="time-button {{gameMode === 'custom' ? 'active' : ''}}" 
+          data-mode="custom"
+          bindtap="selectGameMode"
+        >
+          自定义
+        </button>
+      </view>
+      <!-- 游戏模式时间说明 -->
+      <view class="mode-description">
+        <text wx:if="{{gameMode === 'quick'}}" class="description-text">快速模式：30秒/词</text>
+        <text wx:elif="{{gameMode === 'classic'}}" class="description-text">经典模式：60秒/词</text>
+      </view>
+      <!-- 自定义时间设置 -->
+      <view class="custom-time-setting" wx:if="{{gameMode === 'custom'}}">
+        <text class="setting-label">每词时间：{{customTime}}秒</text>
+        <slider 
+          min="10"
+          max="120"
+          value="{{customTime}}"
+          step="5"
+          activeColor="#ff9800"
+          backgroundColor="rgba(255,255,255,0.3)"
+          bindchange="onCustomTimeChange"
+        />
+      </view>
+    </view>
+    
+    <!-- 词库选择 -->
+    <view class="section">
+      <text class="section-title">词库分类</text>
+      <view class="category-cards">
+        <view 
+          class="category-card {{wordLibrary === 'random' ? 'active' : ''}}" 
+          data-library="random"
+          bindtap="selectWordLibrary"
+        >
+          <view class="category-icon random-icon"></view>
+          <text class="category-name">随机</text>
+        </view>
+        <view 
+          class="category-card {{wordLibrary === 'animal' ? 'active' : ''}}" 
+          data-library="animal"
+          bindtap="selectWordLibrary"
+        >
+          <view class="category-icon animal-icon"></view>
+          <text class="category-name">动物</text>
+        </view>
+        <view 
+          class="category-card {{wordLibrary === 'plant' ? 'active' : ''}}" 
+          data-library="plant"
+          bindtap="selectWordLibrary"
+        >
+          <view class="category-icon plant-icon"></view>
+          <text class="category-name">植物</text>
+        </view>
+        <view 
+          class="category-card {{wordLibrary === 'food' ? 'active' : ''}}" 
+          data-library="food"
+          bindtap="selectWordLibrary"
+        >
+          <view class="category-icon food-icon"></view>
+          <text class="category-name">食物</text>
+        </view>
+        <view 
+          class="category-card {{wordLibrary === 'daily' ? 'active' : ''}}" 
+          data-library="daily"
+          bindtap="selectWordLibrary"
+        >
+          <view class="category-icon daily-icon"></view>
+          <text class="category-name">生活用品</text>
+        </view>
+        <view 
+          class="category-card {{wordLibrary === 'transport' ? 'active' : ''}}" 
+          data-library="transport"
+          bindtap="selectWordLibrary"
+        >
+          <view class="category-icon transport-icon"></view>
+          <text class="category-name">交通工具</text>
+        </view>
+      </view>
+    </view>
+    
+    <!-- 声音设置 -->
+    <view class="section">
+      <view class="setting-item">
+        <text class="setting-label">游戏声音</text>
+        <switch 
+          checked="{{soundEnabled}}"
+          bindchange="toggleSound"
+          color="#4285f4"
+        />
+      </view>
+    </view>
+    
+    <!-- 开始游戏按钮 -->
+    <button class="start-button" bindtap="startGame">开始游戏</button>
+    
+    <!-- 底部提示 -->
+    <view class="bottom-hint">
+      <text>1人持设备猜词，其他人描述词语</text>
+    </view>
+  </view>
+</view>

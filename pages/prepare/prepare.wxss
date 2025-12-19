@@ -1,0 +1,42 @@
+/* prepare.wxss */
+.prepare-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #000000;
+}
+
+.countdown-container {
+  margin-bottom: 60rpx;
+}
+
+.countdown {
+  font-size: 160rpx;
+  font-weight: bold;
+  color: #ffffff;
+  display: inline-block;
+}
+
+.hint-container {
+  margin-bottom: 40rpx;
+}
+
+.hint {
+  font-size: 28rpx;
+  color: #bdc1c6;
+  text-align: center;
+  padding: 0 60rpx;
+}
+
+.ready-container {
+  position: absolute;
+  bottom: 80rpx;
+}
+
+.ready {
+  font-size: 24rpx;
+  color: #bdc1c6;
+  opacity: 0.7;
+}

@@ -1,0 +1,12 @@
+<!-- prepare.wxml -->
+<view class="prepare-container" bindtap="skipCountdown">
+  <view class="countdown-container">
+    <text class="countdown" animation="{{animationData}}">{{countdown}}</text>
+  </view>
+  <view class="hint-container">
+    <text class="hint">请将手机举起，屏幕朝向其他玩家</text>
+  </view>
+  <view class="ready-container">
+    <text class="ready">准备好了吗？</text>
+  </view>
+</view>
